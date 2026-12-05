@@ -8,12 +8,12 @@
 
 | 作品 | 可编辑源码 |
 | --- | --- |
-| The Weight of Light | [下载 0.1.0 源码包](public/weight-of-light-source.zip) |
-| House of Ivory | [下载 0.4.2 源码包](public/house-of-ivory-source.zip) |
-| Campovivo | [下载 0.2.0 源码包](public/campovivo-source.zip) |
-| Sill | [下载 0.2.0 源码包](public/sill-source.zip) |
-| Near & Far | [下载 0.3.2 源码包](public/near-and-far-source.zip) |
-| Pace | [下载 0.3.0 源码包](public/pace-source.zip) |
+| The Weight of Light | [下载 0.1.0 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/weight-of-light-source.zip) |
+| House of Ivory | [下载 0.4.2 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/house-of-ivory-source.zip) |
+| Campovivo | [下载 0.2.0 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/campovivo-source.zip) |
+| Sill | [下载 0.2.0 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/sill-source.zip) |
+| Near & Far | [下载 0.3.2 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/near-and-far-source.zip) |
+| Pace | [下载 0.3.0 源码包](https://raw.githubusercontent.com/wp-i/webArt/main/public/pace-source.zip) |
 
 [展示清单](public/showcase.json)列出首页获准展示的六份设计。The Weight of Light 是[正式准入清单](public/templates.json)中的验收基准。Pace 的视觉方向已获认可，用户设备上的流畅度仍待复核。其余作品的审核状态见[项目交接](HANDOFF.md)。
 
