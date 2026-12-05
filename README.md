@@ -1,12 +1,23 @@
 # WebArt
 
-高质量、可编辑、可下载的短网页集合。根首页展示6份保留设计；第6项现为优化后的Pace精密仪表，缩略图、完整预览和唯一源码下载绑定同一版本。旧稿源码保留用于质量比较，不增加第7种风格。
+六份可预览、可编辑的网页设计，每份都有独立预览和对应版本的 Vite 源码包。你可以直接下载其中一份，也可以在本机运行整个作品目录。
 
-001是用户验收基准。Pace视觉方向获认可，本机性能检查通过，用户设备流畅度仍待复核；006–009尚未达到当前准入标准。首页展示授权、内部品质门和用户验收分别记录，工程测试不提供审美评分。
+[作品与下载](#作品与下载) · [本地运行](#本地运行) · [项目交接](HANDOFF.md)
 
-[项目交接与公开仓库的启动方式](HANDOFF.md)
+## 作品与下载
 
-## 本地预览
+| 作品 | 可编辑源码 |
+| --- | --- |
+| The Weight of Light | [下载 0.1.0 源码包](public/weight-of-light-source.zip) |
+| House of Ivory | [下载 0.4.2 源码包](public/house-of-ivory-source.zip) |
+| Campovivo | [下载 0.2.0 源码包](public/campovivo-source.zip) |
+| Sill | [下载 0.2.0 源码包](public/sill-source.zip) |
+| Near & Far | [下载 0.3.2 源码包](public/near-and-far-source.zip) |
+| Pace | [下载 0.3.0 源码包](public/pace-source.zip) |
+
+[展示清单](public/showcase.json)列出首页获准展示的六份设计。The Weight of Light 是[正式准入清单](public/templates.json)中的验收基准。Pace 的视觉方向已获认可，用户设备上的流畅度仍待复核。其余作品的审核状态见[项目交接](HANDOFF.md)。
+
+## 本地运行
 
 ```powershell
 npm ci
